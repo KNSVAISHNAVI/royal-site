@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+html,body{
+margin:0;
+height:100%;
+overflow:hidden;
+background:black;
+}
+.container{
+position:relative;
+width:100%;
+height:100%;
+}
+.bg{
+width:100%;
+height:100%;
+object-fit:fill;
+}
+.area{
+position:absolute;
+top:53%;
+width:20%;
+height:35%;
+cursor:pointer;
+}
+.manual{left:17%;}
+.courier{left:40%;}
+.digital{left:63%;}
+</style>
+</head>
+<body>
+<div class="container">
+<img class="bg" src="homepage.png">
+
+<a href="manual.html"><div class="area manual"></div></a>
+<a href="courier.html"><div class="area courier"></div></a>
+<a href="digital.html"><div class="area digital"></div></a>
+
+</div>
+</body>
+</html>
